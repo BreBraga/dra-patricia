@@ -12,7 +12,7 @@ const mapa = `https://www.google.com/maps/search/?api=1&query=${encodeURICompone
 
 const LINKS = [
   { titulo: 'Consulta online', sub: 'Para outras cidades e outros países', href: linkWhatsApp('Olá! Gostaria de agendar uma consulta online.'), cor: COR.coral, externo: true },
-  { titulo: 'Conheça meu trabalho', sub: 'Serviços, consultório e dúvidas frequentes', href: '/', cor: COR.mostarda, externo: false },
+  { titulo: 'Conheça meu trabalho', sub: 'Cuidados, consultório e dúvidas frequentes', href: '/', cor: COR.mostarda, externo: false },
   { titulo: 'Como chegar', sub: contato.enderecoCurto, href: mapa, cor: COR.petroleo, externo: true },
   { titulo: 'Currículo Lattes', sub: 'Formação, mestrado e produção científica', href: contato.lattes, cor: COR.verde, externo: true },
 ]

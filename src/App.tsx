@@ -124,7 +124,7 @@ export default function App() {
         <section id="servicos">
           <div className="wrap">
             <div className="sv-head">
-              <div><p className="eyebrow">Serviços</p><h2>Cuidado integral, <em>do início.</em></h2></div>
+              <div><p className="eyebrow">Cuidados</p><h2>Cuidado integral, <em>do início.</em></h2></div>
               <p>Todos os atendimentos com abordagem individualizada, menos medicalizada e baseada em evidências atualizadas.</p>
             </div>
             <Servicos />

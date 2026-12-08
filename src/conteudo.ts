@@ -21,7 +21,7 @@ export function linkWhatsApp(mensagem?: string) {
 
 export const menu = [
   { id: 'sobre', rotulo: 'Sobre mim' },
-  { id: 'servicos', rotulo: 'Serviços' },
+  { id: 'servicos', rotulo: 'Cuidados' },
   { id: 'consultorio', rotulo: 'Consultório' },
   { id: 'abordagem', rotulo: 'Minha abordagem' },
   { id: 'duvidas', rotulo: 'Dúvidas' },
